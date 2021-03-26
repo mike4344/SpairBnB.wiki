@@ -1,4 +1,4 @@
-Welcome to the Medium-clone wiki!
+Welcome to the SpairBnB wiki!
 # MVP Feature List
 ## User Account Creation.
 >* Create an account.
