@@ -1,0 +1,1 @@
+![Animedium Database Schema](https://github.com/mike4344/SpairBnB/blob/d6d4a0bfe18c9308e229e1601597548ba359b9ae/Spairbnb%20(1).pdf)
