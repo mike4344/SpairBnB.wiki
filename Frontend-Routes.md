@@ -13,7 +13,7 @@ This page displays a signup form
 ***
 
 # `/`
-* 
+* This page displays the location search and the navigation bar
 > * `GET /`
 # `/spots`
 This page displays the spot creation form which an authorized user can create there own spot as well as the navigation bar
