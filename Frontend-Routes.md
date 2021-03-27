@@ -31,6 +31,8 @@ This page displays a specific spot along with all relevant content, reviews,  an
 This page displays the map with a search bar, autocomplete and places existing on there as pins
 > * `GET /spots/search`
 
+***
+
 # `/users/:userId`
 This page displays current profile information as well as a navigation bar
 > * `GET /users/:userId`
@@ -42,9 +44,10 @@ This page will display a form with all current profile information in editable f
 > * `GET /users/:userId/edit`
 
 ***
+
 # `/users/:userId/bookings`
 This page will display all booking associated with the user
-> # `GET /users/userId/bookings`
+> * `GET /users/userId/bookings`
 
 ***
 
