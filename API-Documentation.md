@@ -35,3 +35,6 @@ This web app uses the following API routes to dynamically update the page to cre
 >> * reverse geocoding `https://maps.googleapis.com/maps/api/geocode/json?latlng=40.714224,-73.961452&key=YOUR_API_KEY`
 >>> * Components that can be used `postal_code` `country` `route` `locality` `administrative_area`
 >>> * returns JSON, inside the JSON there is results which is an array of objects, address_component, formatted_address(can abstract parts of address), geometry(has the latitude and longitude), location_type, viewport(contains the bounds of the address ), place_id, plus_code.
+
+# Places AutoComplete API
+
