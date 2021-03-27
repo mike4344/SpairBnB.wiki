@@ -23,9 +23,13 @@ This page displays the spot creation form which an authorized user can create th
 
 # `/spots/:id`
 This page displays a specific spot along with all relevant content, reviews,  and navigation bar
-> * `GET /stories/:storyId`
+> * `GET /spots/:spotId`
 
 ***
+
+# `/spots/search`
+This page displays the map with a search bar, autocomplete and places existing on there as pins
+> * `GET /spots/search`
 
 # `/users/:userId`
 This page displays current profile information as well as a navigation bar
