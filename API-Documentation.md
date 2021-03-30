@@ -11,7 +11,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Spots
 > * A logged in user can create/edit/delete spots.
->> * `POST /api/users/:userId/spots`
+>> * `POST /api/spots`
 >> * `PUT /api/spots/:spotsId`
 >> * `DELETE /api/spots/:spotsId`
 
